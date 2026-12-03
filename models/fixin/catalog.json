@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25T06:11:37Z",
+  "generated_at": "2026-12-03T16:17:22Z",
   "generations": [
     {
       "id": "amethyst-6.0",
@@ -72,11 +72,11 @@
       "id": "amethyst-6.0-mixed",
       "gem_name": "Amethyst Mixed",
       "version": "6.0",
-      "tagline": "Trial build: mixed-precision weights",
+      "tagline": "Test build: full run, mixed precision",
       "requires_full_model_access": true,
       "cascade_manifest_name": "manifest_v15",
       "pack": {
-        "content_version": "vad1ae0ec83df",
+        "content_version": "vb2a9e24a8b08",
         "inherits_bundle_fallback": true,
         "files": [
           {
@@ -84,16 +84,16 @@
             "role": "model_part",
             "priority": 0,
             "bytes": 4096,
-            "sha256": "7c7cbd2ad7b245fde1b8cef43c79446ef3a370ef81573cbcdbb701c7f09b229b",
-            "object_key": "models/fixin/blobs/sha256/7c7cbd2ad7b245fde1b8cef43c79446ef3a370ef81573cbcdbb701c7f09b229b"
+            "sha256": "2fd90f349e36db5bfd4cddb8a03093a5df96c5946d31e0b7b6f2477b1b857308",
+            "object_key": "models/fixin/blobs/sha256/2fd90f349e36db5bfd4cddb8a03093a5df96c5946d31e0b7b6f2477b1b857308"
           },
           {
             "path": "Amethyst_60_Mixed.mlmodelc/coremldata.bin",
             "role": "model_part",
             "priority": 0,
             "bytes": 8192,
-            "sha256": "112ad328df6b601d266c960f754e2d01b75400424223d34ca74c2d952a9135f1",
-            "object_key": "models/fixin/blobs/sha256/112ad328df6b601d266c960f754e2d01b75400424223d34ca74c2d952a9135f1"
+            "sha256": "4b6b8bf0f3fdd76fd489e293e76f53f9f479641a922af387992b517c46aa43f0",
+            "object_key": "models/fixin/blobs/sha256/4b6b8bf0f3fdd76fd489e293e76f53f9f479641a922af387992b517c46aa43f0"
           },
           {
             "path": "Amethyst_60_Mixed.mlmodelc/encryptionInfo/coremldata.bin",
@@ -108,24 +108,24 @@
             "role": "model_part",
             "priority": 0,
             "bytes": 331776,
-            "sha256": "c1497d3fb08f8cd6b00d9b604cb4853337d6164b41fff02883b729075629c996",
-            "object_key": "models/fixin/blobs/sha256/c1497d3fb08f8cd6b00d9b604cb4853337d6164b41fff02883b729075629c996"
+            "sha256": "47f974c61f6283e8e003a7c417bad78f05f18bd675177efb1d3160eeaacf7c49",
+            "object_key": "models/fixin/blobs/sha256/47f974c61f6283e8e003a7c417bad78f05f18bd675177efb1d3160eeaacf7c49"
           },
           {
             "path": "Amethyst_60_Mixed.mlmodelc/weights/weight.bin",
             "role": "model_part",
             "priority": 0,
             "bytes": 47194112,
-            "sha256": "7d49bc800171de439199f45ecf7f64bf4c68191a7d463c4a299d5940933c911e",
-            "object_key": "models/fixin/blobs/sha256/7d49bc800171de439199f45ecf7f64bf4c68191a7d463c4a299d5940933c911e"
+            "sha256": "9a1fb6baf1d92364987d38eb89a7982739f61bef7d6a7128b20285711697821a",
+            "object_key": "models/fixin/blobs/sha256/9a1fb6baf1d92364987d38eb89a7982739f61bef7d6a7128b20285711697821a"
           },
           {
             "path": "manifest_amethyst_60_mixed.json",
             "role": "multihead_manifest",
             "priority": 0,
-            "bytes": 93223,
-            "sha256": "5fd31f597b42b52d177c14e7e0eff9ad9cc48d9a5e6cd1d1311ba359ff3fafc6",
-            "object_key": "models/fixin/blobs/sha256/5fd31f597b42b52d177c14e7e0eff9ad9cc48d9a5e6cd1d1311ba359ff3fafc6"
+            "bytes": 103783,
+            "sha256": "1289cc020a2529a1249dd8716a4ae39b936097b3828d1bc9596eb1d4c8831b4e",
+            "object_key": "models/fixin/blobs/sha256/1289cc020a2529a1249dd8716a4ae39b936097b3828d1bc9596eb1d4c8831b4e"
           }
         ]
       },

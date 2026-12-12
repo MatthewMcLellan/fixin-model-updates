@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T03:42:33Z",
+  "generated_at": "2026-12-12T03:48:42Z",
   "generations": [
     {
       "id": "amethyst-6.0",
@@ -52,7 +52,7 @@
       "requires_full_model_access": true,
       "cascade_manifest_name": "routes_v17",
       "pack": {
-        "content_version": "vb140b61645bd",
+        "content_version": "v753bae716f36",
         "inherits_bundle_fallback": true,
         "files": [
           {
@@ -67,9 +67,9 @@
             "path": "models/vit_multihead.tflite",
             "role": "model",
             "priority": 1,
-            "bytes": 179785529,
-            "sha256": "4e3b2a3f9e80423199b61c2b405eafa81cf0a666fc4ae3472689d8bd187dd71b",
-            "object_key": "models/fixin/blobs/sha256/4e3b2a3f9e80423199b61c2b405eafa81cf0a666fc4ae3472689d8bd187dd71b"
+            "bytes": 179276905,
+            "sha256": "c6751f8193518352ca2fd97f886f2320e3b28b2445cd29d0ba72987bd0d94120",
+            "object_key": "models/fixin/blobs/sha256/c6751f8193518352ca2fd97f886f2320e3b28b2445cd29d0ba72987bd0d94120"
           },
           {
             "path": "routes_v17.json",

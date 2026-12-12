@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25T05:59:03Z",
+  "generated_at": "2026-12-12T03:42:33Z",
   "generations": [
     {
       "id": "amethyst-6.0",
@@ -40,6 +40,48 @@
         ]
       },
       "availability": "sapphire_plans",
+      "tint_hex": "#8E44AD",
+      "multi_head_manifest_name": "vit_manifest",
+      "min_app_version": "1.5.7"
+    },
+    {
+      "id": "amethyst-6.1",
+      "gem_name": "Amethyst",
+      "version": "6.1",
+      "tagline": "Test build: the larger Amethyst, admins only",
+      "requires_full_model_access": true,
+      "cascade_manifest_name": "routes_v17",
+      "pack": {
+        "content_version": "vb140b61645bd",
+        "inherits_bundle_fallback": true,
+        "files": [
+          {
+            "path": "models/vit_manifest.json",
+            "role": "multihead_manifest",
+            "priority": 0,
+            "bytes": 111322,
+            "sha256": "15bb8282d29d7aa1b2df4a45ffa6eb6e27065585efeeb47891caa2f508f96f98",
+            "object_key": "models/fixin/blobs/sha256/15bb8282d29d7aa1b2df4a45ffa6eb6e27065585efeeb47891caa2f508f96f98"
+          },
+          {
+            "path": "models/vit_multihead.tflite",
+            "role": "model",
+            "priority": 1,
+            "bytes": 179785529,
+            "sha256": "4e3b2a3f9e80423199b61c2b405eafa81cf0a666fc4ae3472689d8bd187dd71b",
+            "object_key": "models/fixin/blobs/sha256/4e3b2a3f9e80423199b61c2b405eafa81cf0a666fc4ae3472689d8bd187dd71b"
+          },
+          {
+            "path": "routes_v17.json",
+            "role": "cascade_manifest",
+            "priority": 0,
+            "bytes": 15949,
+            "sha256": "a2d67a8b241bfd9e49ebcc6edc06e3adb31f725240ce814be5acdabf3dd04110",
+            "object_key": "models/fixin/blobs/sha256/a2d67a8b241bfd9e49ebcc6edc06e3adb31f725240ce814be5acdabf3dd04110"
+          }
+        ]
+      },
+      "availability": "admin_only",
       "tint_hex": "#8E44AD",
       "multi_head_manifest_name": "vit_manifest",
       "min_app_version": "1.5.7"

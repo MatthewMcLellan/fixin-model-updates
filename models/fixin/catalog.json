@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T16:17:22Z",
+  "generated_at": "2026-12-12T03:28:57Z",
   "generations": [
     {
       "id": "amethyst-6.0",
@@ -132,6 +132,72 @@
       "tint_hex": "#A569BD",
       "availability": "admin_only",
       "multi_head_manifest_name": "manifest_amethyst_60_mixed",
+      "min_app_version": "1.5.7"
+    },
+    {
+      "id": "amethyst-6.1-mixed",
+      "gem_name": "Amethyst Mixed",
+      "version": "6.1",
+      "tagline": "Test build: Amethyst 6.1, mixed precision",
+      "requires_full_model_access": true,
+      "cascade_manifest_name": "manifest_v15",
+      "pack": {
+        "content_version": "vc1832d6f63b8",
+        "inherits_bundle_fallback": true,
+        "files": [
+          {
+            "path": "Amethyst_61_Mixed.mlmodelc/analytics/coremldata.bin",
+            "role": "model_part",
+            "priority": 0,
+            "bytes": 4096,
+            "sha256": "c44dfe346f6ec7db693db6a07e2767f14100100ffd1d91d0295a35fd72f7aef0",
+            "object_key": "models/fixin/blobs/sha256/c44dfe346f6ec7db693db6a07e2767f14100100ffd1d91d0295a35fd72f7aef0"
+          },
+          {
+            "path": "Amethyst_61_Mixed.mlmodelc/coremldata.bin",
+            "role": "model_part",
+            "priority": 0,
+            "bytes": 8192,
+            "sha256": "0b22dd4f65540d8e950fbc4207c7d58368f723a1292839b309a67fe2fea0fb6b",
+            "object_key": "models/fixin/blobs/sha256/0b22dd4f65540d8e950fbc4207c7d58368f723a1292839b309a67fe2fea0fb6b"
+          },
+          {
+            "path": "Amethyst_61_Mixed.mlmodelc/encryptionInfo/coremldata.bin",
+            "role": "model_part",
+            "priority": 0,
+            "bytes": 144,
+            "sha256": "f31be94964796ad3fa4c5342e4d5d371b61fe2387d705488b389f4670c8d0b32",
+            "object_key": "models/fixin/blobs/sha256/f31be94964796ad3fa4c5342e4d5d371b61fe2387d705488b389f4670c8d0b32"
+          },
+          {
+            "path": "Amethyst_61_Mixed.mlmodelc/model.mil",
+            "role": "model_part",
+            "priority": 0,
+            "bytes": 331776,
+            "sha256": "1efc3983bea5c0036af9199be810eec0c691963968a0bb8795bae3601dac34ec",
+            "object_key": "models/fixin/blobs/sha256/1efc3983bea5c0036af9199be810eec0c691963968a0bb8795bae3601dac34ec"
+          },
+          {
+            "path": "Amethyst_61_Mixed.mlmodelc/weights/weight.bin",
+            "role": "model_part",
+            "priority": 0,
+            "bytes": 179286016,
+            "sha256": "8d2112661ba5620759cca52c3abc21f89d8b5fba38f8557a572fc799bb8d5dea",
+            "object_key": "models/fixin/blobs/sha256/8d2112661ba5620759cca52c3abc21f89d8b5fba38f8557a572fc799bb8d5dea"
+          },
+          {
+            "path": "manifest_amethyst_61_mixed.json",
+            "role": "multihead_manifest",
+            "priority": 0,
+            "bytes": 99182,
+            "sha256": "16abe527d93f7face9d28819f7108d6fd2afe6ddddc012fff156280b02bc8f39",
+            "object_key": "models/fixin/blobs/sha256/16abe527d93f7face9d28819f7108d6fd2afe6ddddc012fff156280b02bc8f39"
+          }
+        ]
+      },
+      "tint_hex": "#A569BD",
+      "availability": "admin_only",
+      "multi_head_manifest_name": "manifest_amethyst_61_mixed",
       "min_app_version": "1.5.7"
     },
     {
